@@ -1,0 +1,6 @@
+{
+  "name": "ApexCoat AutoWorks",
+  "description": "Premium vehicle denting, painting, restoration, ceramic coating, and body repair workshop for two-wheelers, cars, commercial fleets, and heavy vehicles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
